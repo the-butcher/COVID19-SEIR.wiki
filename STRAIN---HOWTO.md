@@ -1,1 +1,0 @@
-STRAIN - HOWTO
